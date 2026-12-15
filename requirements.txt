@@ -1,0 +1,9 @@
+youtube-transcript-api
+google-genai
+pydantic
+python-dotenv
+google-api-python-client
+google-auth
+tenacity
+requests
+httpx
